@@ -1,5 +1,5 @@
 {% set name = "imap-tools" %}
-{% set version = "1.16.0" %}
+{% set version = "1.17.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 70cc760915965f9efd3ce2b43cbdafeca40849aedbea3623019536dc1def95b6
+  sha256: 11abc29115f17d42e954ce3e91892e03f07e7e1d00b1cb50844f33eae000b18c
 
 build:
   noarch: python
